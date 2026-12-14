@@ -1,0 +1,10 @@
+
+
+Crear un repositorio?
+     git init
+
+Para dar seguimiento a los archivos con git usamos..
+     git add .
+
+Para que los archivos a los que git da seguimiento los VERSIONE, usamos
+     git commit -m 'mensaje'
